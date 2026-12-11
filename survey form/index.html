@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Candy & Sweets Survey</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <h1 id="title">Candy & Sweets Survey</h1> 
+    <p id="description">Please fill out the following information correctly.</p>
+    <form id="survey-form">
+      <fieldset>
+        <label for="name" id="name-label">Full name:</br><input id="name" type="text" placeholder="Enter your name here..." required>
+        </label></br>
+        <label for="email" id="email-label">Email address:</br><input id="email" type="email" placeholder="Enter your email here..." required></label></br>
+        <label for="age" id="number-label">Age (optional):</br><input id="number" type="number" min="12" max="55" placeholder="Age"></br>
+        </label>
+     </fieldset>
+     <fieldset>
+        <label for="Explain">Which type of candy do you prefer?
+          <select id="dropdown">
+            <option value="">Select one</option>
+            <option value="1">Spicy</option>
+            <option value="2">Sweet</option>
+            <option value="3">Sour</option>
+            <option value="4">Mixed flavours</option>
+          </select>
+        </label>
+     </fieldset>
+     <fieldset>
+       <legend>Would your friends agree with your choice?</legend>
+      <label for="Definitely"><input id="definitely" name="choice" type="radio" class="inline" value="good">Definitely</label></br>
+      <label for="maybe"><input id="maybe" name="choice" type="radio" class="inline" value="neutral">Maybe</label></br>
+      <label for="No-way"><input id="no-way" name="choice" type="radio" class="inline" value="bad">No way</label></br>
+     </fieldset>
+     <fieldset>
+       <legend>How often do you eat sweets?</legend>
+      <label for="everyday"><input id="everyday" name="prefer" type="radio" class="inline" value="bad">Everyday</label></br>
+      <label for="sometimes"><input id="sometimes" name="prefer" type="radio" class="inline" value="neutral">Sometimes</label></br>
+      <label for="rarely"><input id="rarely" name="prefer" type="radio"  value="good" class="inline">Rarely</label></br>
+      </fieldset>
+      <fieldset>
+        <legend>Which flavours have you tried(Ckeck all that apply)</legend> 
+        <label for="coconut"><input id="coconut" type="checkbox" value="nice" name="flavor" class="flavour">Coconut</label></br>
+        <label for="apple"><input id="apple" value="sweet" name="flavor" type="checkbox" class="flavour">Apple</label></br>
+        <label for="chilly"><input id="chilly" value="tough" type="checkbox" name="flavor" class="flavour">Chilly</label></br>
+        <label for="chocolate"><input id="chocolate" name="flavor" type="checkbox" value="smooth" class="flavour">Chocolate</label></br>
+        <label for="cinammon"><input id="cinammon" type="checkbox" value="tangy" name="flavor" class="flavour">Cinammon</label></br>
+        <label for="peppermint"><input id="peppermint" name="flavor" type="checkbox" value="cold" class="flavour">Peppermint</label></br>
+        <label for="caramel"><input id="caramel" value="best" type="checkbox" name="flavor" class="flavour">Caramel</label></br>
+     </fieldset>
+     <fieldset>
+        <label for="bio">Any review/coment about the survey:</br><textarea id="bio" name="bio" rows="4" cols="28" placeholder="Enter your comment here..."></textarea></label>
+     </fieldset>
+     <input type="Submit" id="submit">
+    </form>
+  </body>
+</html>
